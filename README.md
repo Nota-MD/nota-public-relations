@@ -3,7 +3,7 @@
 <p align="center">Nota 设计说明与实现记录。</p>
 
 <p align="center">
-  <a href="https://nota-md.github.io/Nota-public-relations/"><img alt="Online stories" src="https://img.shields.io/badge/read-online-2f6feb?style=flat-square"></a>
+  <a href="https://nota-md.github.io/nota-public-relations/"><img alt="Online stories" src="https://img.shields.io/badge/read-online-2f6feb?style=flat-square"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/License-CC%20BY%204.0-2e3440?style=flat-square"></a>
   <a href="https://github.com/Nota-MD/Nota-public-relations/actions/workflows/pages.yml"><img alt="Deploy GitHub Pages" src="https://github.com/Nota-MD/Nota-public-relations/actions/workflows/pages.yml/badge.svg"></a>
 </p>
@@ -29,7 +29,7 @@
 
 - [Nota 想成为什么样的软件](./Philosophy/what-kind-of-software.md)
 
-全文入口：[nota-md.github.io/Nota-public-relations](https://nota-md.github.io/Nota-public-relations/)
+全文入口：[nota-md.github.io/nota-public-relations](https://nota-md.github.io/nota-public-relations/)
 
 ## 相关仓库
 

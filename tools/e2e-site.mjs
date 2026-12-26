@@ -6,7 +6,7 @@ import { spawnSync } from "node:child_process";
 import puppeteer from "puppeteer-core";
 
 const root = resolve(".vitepress/dist");
-const basePath = "/Nota-public-relations";
+const basePath = "/nota-public-relations";
 const mime = new Map([
   [".css", "text/css; charset=utf-8"],
   [".html", "text/html; charset=utf-8"],

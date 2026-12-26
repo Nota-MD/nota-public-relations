@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Nota Mono";
-  src: url("/Nota-public-relations/fonts/IBMPlexMono-Regular.woff2") format("woff2");
+  src: url("/nota-public-relations/fonts/IBMPlexMono-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Nota CJK";
-  src: url("/Nota-public-relations/fonts/IBMPlexSansSC-Regular.woff2") format("woff2");
+  src: url("/nota-public-relations/fonts/IBMPlexSansSC-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: "Nota CJK";
-  src: url("/Nota-public-relations/fonts/IBMPlexSansSC-SemiBold.woff2") format("woff2");
+  src: url("/nota-public-relations/fonts/IBMPlexSansSC-SemiBold.woff2") format("woff2");
   font-style: normal;
   font-weight: 600;
   font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: "Nota CJK";
-  src: url("/Nota-public-relations/fonts/IBMPlexSansSC-Bold.woff2") format("woff2");
+  src: url("/nota-public-relations/fonts/IBMPlexSansSC-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: 700;
   font-display: swap;

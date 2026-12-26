@@ -1,6 +1,6 @@
 import { defineConfig } from "vitepress";
 
-const base = process.env.VITEPRESS_BASE ?? "/Nota-public-relations/";
+const base = process.env.VITEPRESS_BASE ?? "/nota-public-relations/";
 
 export default defineConfig({
   lang: "zh-CN",
@@ -31,7 +31,7 @@ export default defineConfig({
       { text: "开发故事", link: "/Stories/" },
       {
         text: "主题转换器",
-        link: "https://nota-md.github.io/Nota-theme-converter/",
+        link: "https://nota-md.github.io/nota-theme-converter/",
       },
       { text: "Nota 主程序", link: "https://github.com/Nota-MD/Nota" },
       { text: "主题", link: "https://github.com/Nota-MD/Nota-themes" },
@@ -99,7 +99,7 @@ export default defineConfig({
     },
     editLink: {
       pattern:
-        "https://github.com/Nota-MD/Nota-public-relations/edit/main/:path",
+        "https://github.com/Nota-MD/nota-public-relations/edit/main/:path",
       text: "在 GitHub 上改进这篇内容",
     },
     footer: {
